@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Not found</title>
+<meta name="robots" content="noindex">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#05060a;color:#fff;
+font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:17px;text-align:center;padding:24px}
+a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}p{opacity:.8;line-height:1.5}</style></head>
+<body><p>Nothing here. <a href="https://ctmhod.github.io/">All apps</a></p>
+<script>
+var map={routify:"Routify",tubify:"Tubify",walletify:"Walletify",stationify:"Stationify",islamify:"Islamify",vpnify:"Vpnify"};
+var seg=location.pathname.split("/").filter(Boolean);
+for(var i=seg.length-1;i>=0;i--){var k=seg[i].toLowerCase().replace(/\.html$/,"");
+ if(map[k]){location.replace("https://ctmhod.github.io/"+map[k]+"/");break}}
+</script></body></html>
